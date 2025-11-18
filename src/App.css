@@ -1,0 +1,72 @@
+#root, .app-root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.app-header h1 {
+  margin: 0 0 0.25rem 0;
+  font-size: 2.25rem;
+}
+.subtitle {
+  margin: 0 0 1rem 0;
+  color: #bdbdbd;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.control {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  color: #ddd;
+}
+.control input[type="range"] { vertical-align: middle; }
+.size-value { font-size: 0.85rem; color: #ccc; margin-left: 0.25rem }
+
+button {
+  background: #1a1a1a;
+  color: #eee;
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button.active { background: #444; }
+
+.canvas-wrap {
+  width: 100%;
+  height: 65vh;
+  min-height: 360px;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 8px;
+  overflow: hidden;
+  background: linear-gradient(180deg,#111, #0b0b0b);
+}
+.canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none; /* allow drawing on touch */
+  background: transparent;
+}
+
+.footer { margin-top: 0.6rem; color: #999 }
+
+@media (prefers-color-scheme: light) {
+  .app-root { color: #222; background: #fff }
+  .subtitle { color: #555 }
+  button { background: #f2f2f2; color: #111 }
+  .canvas-wrap { background: linear-gradient(180deg,#fff,#f7f7f7); border-color: rgba(0,0,0,0.06) }
+}
